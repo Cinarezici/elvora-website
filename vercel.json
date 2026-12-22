@@ -12,6 +12,17 @@
       }
     },
     {
+      "src": "^/b2b/(en|de|fr|es)$",
+      "status": 308,
+      "headers": {
+        "Location": "/b2b/$1/"
+      }
+    },
+    {
+      "src": "^/b2b/(en|de|fr|es)/$",
+      "dest": "/b2b/$1/index.html"
+    },
+    {
       "src": "^/b2b/img/.*",
       "headers": {
         "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"

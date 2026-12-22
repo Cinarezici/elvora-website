@@ -1522,6 +1522,21 @@
     'API entegrasyonları': 'API integrations',
     'Özel veritabanı çözümleri': 'Custom database solutions',
 
+    /* ---- Elvora B2B kartları ---- */
+    'Karar vericileri bulur, onlara sizin adınıza mail yazıp göndeririz.':
+      'We find decision makers, then write and send emails to them in your name.',
+    '$1.000': '$1,000',
+    'ilk ödeme': 'first payment',
+    '15. gün': 'Day 15',
+    'ilk mail': 'first email',
+    'Karar vericileri buluyor, onlara müşterimizin adına mail yazıp gönderiyor, ilgilenen kişiyi takvime yönlendiriyoruz.':
+      'We find decision makers, write and send emails to them in our client’s name, and direct anyone interested to the calendar.',
+    'İlk ödeme, KDV hariç': 'First payment, excl. VAT',
+    'İlk mail': 'First email',
+    'Hesap ısınması': 'Account warm-up',
+    'Paket seçeneği': 'Plans',
+    'Hizmeti ve fiyatları gör': 'See the service and pricing',
+
     /* ---- hizmetler/b2b-satis-otomasyonu.html ---- */
     'Sıcak lead soğumadan,': 'Before a hot lead goes cold,',
     'doğru kişiye ulaşsın.': 'get it to the right person.',
@@ -2063,6 +2078,12 @@
       if (!d.dataset.tr) d.dataset.tr = d.content;
       d.content = toEn ? (LOOKUP[norm(d.dataset.tr)] ?? d.dataset.tr) : d.dataset.tr;
     }
+
+    // B2B sayfasının dilleri ayrı adreslerde: linkler seçili dile gider
+    document.querySelectorAll('a[href*="b2b/"]').forEach((a) => {
+      const m = a.getAttribute('href').match(/^((?:\.\.\/)*|\/)b2b\/(?:en\/)?(#.*)?$/);
+      if (m) a.setAttribute('href', `${m[1]}b2b/${toEn ? 'en/' : ''}${m[2] || ''}`);
+    });
 
     document.documentElement.lang = toEn ? 'en' : 'tr';
     document.querySelectorAll('.lang__btn').forEach((b) => {

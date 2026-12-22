@@ -1,0 +1,163 @@
+# sıra ¦ English ¦ Deutsch ¦ Français ¦ Español  (sıra, sayfa.html içindeki metin sırasıdır; tutarlar kur.py içinde dile göre biçimlenir)
+0 ¦ Skip to content ¦ Zum Inhalt springen ¦ Aller au contenu ¦ Ir al contenido
+1 ¦ Elvora, top of page ¦ Elvora, zum Seitenanfang ¦ Elvora, haut de page ¦ Elvora, inicio de la página
+3 ¦ Page ¦ Seite ¦ Page ¦ Página
+4 ¦ Email ¦ E-Mail ¦ E-mail ¦ Correo
+5 ¦ Dashboard ¦ Dashboard ¦ Tableau de bord ¦ Panel
+6 ¦ Pricing ¦ Preise ¦ Tarifs ¦ Precios
+7 ¦ Timeline ¦ Zeitplan ¦ Calendrier ¦ Calendario
+8 ¦ Terms ¦ Bedingungen ¦ Conditions ¦ Condiciones
+9 ¦ Request a call ¦ Gespräch anfragen ¦ Demander un appel ¦ Solicitar una llamada
+10 ¦ A closed, upright envelope in thick white paper. Cool morning light falls on it and the flap is embossed with the word Elvora. ¦ Ein aufrecht stehender, geschlossener Umschlag aus dickem weißem Papier im kühlen Morgenlicht. Auf der Lasche ist Elvora eingeprägt. ¦ Une enveloppe fermée en papier blanc épais, posée debout dans la lumière froide du matin. Le nom Elvora est gaufré sur le rabat. ¦ Un sobre cerrado de papel blanco grueso, de pie bajo la luz fría de la mañana. En la solapa se lee Elvora en relieve.
+11 ¦ We write to new customers in your name. ¦ Wir schreiben neue Kunden in Ihrem Namen an. ¦ Nous écrivons à vos futurs clients en votre nom. ¦ Escribimos a nuevos clientes en su nombre.
+12 ¦ We find the person who makes the decision at the companies you want to sell to, then write and send your email. Anyone who is interested goes straight to your calendar. ¦ Wir finden in Ihren Zielunternehmen die Person, die entscheidet, und schreiben und versenden Ihre E-Mail. Wer Interesse hat, bucht einen Termin in Ihrem Kalender. ¦ Dans les entreprises que vous visez, nous trouvons la personne qui décide, puis nous rédigeons et envoyons votre e-mail. Les personnes intéressées sont orientées vers votre agenda. ¦ Encontramos a la persona que decide en las empresas a las que quiere vender, redactamos su correo y lo enviamos. A quien muestra interés lo dirigimos a su calendario.
+13 ¦ See pricing ¦ Preise ansehen ¦ Voir les tarifs ¦ Ver precios
+14 ¦ The same envelope on day fifteen, in late sunlight. The recipient’s address is written on the front. ¦ Derselbe Umschlag am fünfzehnten Tag in später Sonne. Auf der Vorderseite steht die Adresse des Empfängers. ¦ La même enveloppe au quinzième jour, sous un soleil tardif. L’adresse du destinataire figure au recto. ¦ El mismo sobre el día quince, bajo el sol de la tarde. En el anverso figura la dirección del destinatario.
+16 ¦ The accounts are ready. Your first email goes out today. ¦ Die Konten sind bereit. Ihre erste E-Mail geht heute raus. ¦ Les comptes sont prêts. Votre premier e-mail part aujourd’hui. ¦ Las cuentas están listas. Su primer correo sale hoy.
+17 ¦ First, we warm up the email accounts. ¦ Zuerst wärmen wir die E-Mail-Konten auf. ¦ D’abord, nous préparons les comptes d’envoi. ¦ Primero calentamos las cuentas de correo.
+18 ¦ When a new account suddenly sends a lot of email, its messages can land in spam. So we send 2 on the first day, add 2 more each day and stop at 15. We never shorten these 14 days for anyone. ¦ Verschickt ein neues Konto plötzlich viele E-Mails, können sie im Spam landen. Deshalb senden wir am ersten Tag 2, erhöhen täglich um 2 und bleiben dann bei 15. Diese 14 Tage verkürzen wir für niemanden. ¦ Si un nouveau compte envoie soudain beaucoup d’e-mails, ils risquent d’arriver dans les spams. Nous en envoyons donc 2 le premier jour, puis 2 de plus chaque jour, jusqu’à 15. Nous ne raccourcissons ces 14 jours pour personne. ¦ Si una cuenta nueva envía de golpe muchos correos, pueden acabar en spam. Por eso enviamos 2 el primer día, sumamos 2 cada día y nos quedamos en 15. No acortamos estos 14 días para nadie.
+19 ¦ Daily emails per account during warm-up ¦ E-Mails pro Konto und Tag während der Aufwärmphase ¦ E-mails par compte et par jour pendant la préparation ¦ Correos diarios por cuenta durante el calentamiento
+28 ¦ Close-up of the envelope flap, showing the paper fibres, the shadow of the fold and the embossed name. ¦ Nahaufnahme der Umschlaglasche mit Papierfasern, Falzschatten und geprägtem Schriftzug. ¦ Gros plan sur le rabat : fibres du papier, ombre du pli et nom gaufré. ¦ Primer plano de la solapa: se ven las fibras del papel, la sombra del pliegue y el nombre en relieve.
+29 ¦ We handle everything from the list to the reply. ¦ Von der Liste bis zur Antwort übernehmen wir alles. ¦ De la liste à la réponse, nous nous occupons de tout. ¦ Nos ocupamos de todo, de la lista a la respuesta.
+30 ¦ We verify the addresses, write the emails, send them and read the replies every day. We direct anyone who is interested to your calendar. You run the sales call. ¦ Wir prüfen die Adressen, schreiben und versenden die E-Mails und lesen täglich die Antworten. Interessenten leiten wir zu Ihrem Kalender weiter. Das Verkaufsgespräch führen Sie. ¦ Nous vérifions les adresses, rédigeons et envoyons les e-mails, puis lisons les réponses chaque jour. Nous orientons les personnes intéressées vers votre agenda. Vous menez l’entretien de vente. ¦ Verificamos las direcciones, redactamos y enviamos los correos y leemos las respuestas cada día. Dirigimos a los interesados a su calendario. La reunión de ventas la lleva usted.
+31 ¦ See what we write in your name. ¦ Sehen Sie, was wir in Ihrem Namen schreiben. ¦ Voyez ce que nous écrivons en votre nom. ¦ Vea lo que escribimos en su nombre.
+32 ¦ Sample text. Yours is written for your product and your target companies. ¦ Beispieltext. Ihrer wird auf Ihr Produkt und Ihre Zielunternehmen zugeschnitten. ¦ Texte d’exemple. Le vôtre sera adapté à votre produit et aux entreprises visées. ¦ Texto de ejemplo. El suyo se adapta a su producto y a sus empresas objetivo.
+33 ¦ Sample email ¦ Beispiel-E-Mail ¦ Exemple d’e-mail ¦ Correo de ejemplo
+34 ¦ From ¦ Von ¦ De ¦ De
+35 ¦ [Your name], [Your company] ¦ [Ihr Name], [Ihr Unternehmen] ¦ [Votre nom], [Votre entreprise] ¦ [Su nombre], [Su empresa]
+36 ¦ To ¦ An ¦ À ¦ Para
+37 ¦ [Decision maker’s name], purchasing manager, [Target company] ¦ [Name], Einkaufsleitung, [Zielunternehmen] ¦ [Nom du décideur], responsable achats, [Entreprise visée] ¦ [Nombre], responsable de compras, [Empresa objetivo]
+38 ¦ Subject ¦ Betreff ¦ Objet ¦ Asunto
+39 ¦ Supplier information for [product group] ¦ Lieferanteninformation zu [Produktgruppe] ¦ Informations fournisseur : [famille de produits] ¦ Información de proveedor para [grupo de productos]
+40 ¦ Hello [Decision maker’s name], ¦ Guten Tag [Name], ¦ Bonjour [Nom du décideur], ¦ Hola, [Nombre]:
+41 ¦ We are [Your company] and we make [product group]. I am writing because I believe you look after this area of purchasing at [Target company]. ¦ wir sind [Ihr Unternehmen] und stellen [Produktgruppe] her. Ich schreibe Ihnen, weil Sie meines Wissens bei [Zielunternehmen] für diesen Einkauf zuständig sind. ¦ [Votre entreprise] fabrique [famille de produits]. Je vous écris car je pense que vous suivez ces achats chez [Entreprise visée]. ¦ En [Su empresa] fabricamos [grupo de productos]. Le escribo porque creo que usted lleva estas compras en [Empresa objetivo].
+42 ¦ If you are considering a new supplier, I can take you through our products, lead times and prices in a 15-minute call. Is there a day next week that suits you? ¦ Falls Sie einen neuen Lieferanten prüfen, stelle ich Ihnen Produkte, Lieferzeiten und Preise gern in 15 Minuten vor. Passt Ihnen ein Tag in der kommenden Woche? ¦ Si vous étudiez un nouveau fournisseur, je peux vous présenter nos produits, nos délais et nos prix en 15 minutes. Un jour vous conviendrait-il la semaine prochaine ? ¦ Si está valorando un nuevo proveedor, puedo explicarle nuestros productos, plazos y precios en una llamada de 15 minutos. ¿Le viene bien algún día de la próxima semana?
+43 ¦ If a colleague looks after this, their name is all I need. ¦ Falls jemand anderes zuständig ist, genügt mir der Name. ¦ Si un collègue s’en occupe, son nom me suffit. ¦ Si lo lleva otra persona, basta con que me diga su nombre.
+44 ¦ Kind regards, ¦ Mit freundlichen Grüßen ¦ Cordialement, ¦ Un saludo,
+45 ¦ [Your name], [Your role] ¦ [Ihr Name], [Ihre Position] ¦ [Votre nom], [Votre fonction] ¦ [Su nombre], [Su cargo]
+46 ¦ [Company address and phone] ¦ [Adresse und Telefon des Unternehmens] ¦ [Adresse et téléphone de l’entreprise] ¦ [Dirección y teléfono de la empresa]
+47 ¦ If you would rather not hear from us, reply “no thanks” and we will not write again. ¦ Wenn Sie keine E-Mails mehr wünschen, antworten Sie mit „Nein danke“. Wir schreiben Ihnen dann nicht mehr. ¦ Si vous ne souhaitez plus recevoir nos e-mails, répondez « non merci » et nous ne vous écrirons plus. ¦ Si no desea recibir más correos, responda «no, gracias» y no volveremos a escribirle.
+48 ¦ It goes to the right person ¦ Sie erreicht die richtige Person ¦ Il va à la bonne personne ¦ Llega a la persona correcta
+49 ¦ We check the recipient’s name, role and address first. ¦ Name, Position und Adresse prüfen wir vorab. ¦ Nous vérifions d’abord son nom, sa fonction et son adresse. ¦ Antes verificamos su nombre, cargo y dirección.
+50 ¦ It says why you are writing ¦ Der Grund ist sofort klar ¦ La raison est claire ¦ El motivo queda claro
+51 ¦ The opening line explains why this person received it. ¦ Der erste Satz sagt, warum gerade diese Person die E-Mail erhält. ¦ La première phrase dit pourquoi cette personne reçoit l’e-mail. ¦ La primera frase explica por qué lo recibe esa persona.
+52 ¦ It asks one question ¦ Sie stellt nur eine Frage ¦ Il pose une seule question ¦ Hace una sola pregunta
+53 ¦ And it is easy to answer: is there a day that suits you? ¦ Und die ist leicht zu beantworten: Welcher Tag passt Ihnen? ¦ La réponse est simple : quel jour vous convient ? ¦ Y es fácil de responder: ¿qué día le viene bien?
+54 ¦ It is easy to say no ¦ Ein Nein ist einfach ¦ Il est facile de dire non ¦ Decir que no es fácil
+55 ¦ Anyone who opts out never gets another email. ¦ Wer ablehnt, bekommt keine weitere E-Mail. ¦ Toute personne qui refuse ne reçoit plus d’e-mail. ¦ Quien lo rechaza no recibe más correos.
+56 ¦ You approve it first ¦ Sie geben sie zuerst frei ¦ Vous validez d’abord ¦ Usted lo aprueba antes
+57 ¦ Nothing is sent without your approval. ¦ Ohne Ihre Freigabe wird nichts versendet. ¦ Rien n’est envoyé sans votre accord. ¦ No se envía nada sin su aprobación.
+58 ¦ White envelopes in rows reaching to the horizon, each flap embossed with the word Elvora. ¦ Weiße Umschläge in Reihen bis zum Horizont, jeder mit geprägtem Elvora-Schriftzug. ¦ Des enveloppes blanches alignées jusqu’à l’horizon, chacune gaufrée du nom Elvora. ¦ Sobres blancos en filas hasta el horizonte, cada uno con el nombre Elvora en relieve.
+59 ¦ We write to up to 3.000 decision makers a month. ¦ Wir schreiben bis zu 3.000 Entscheider im Monat an. ¦ Nous écrivons à 3.000 décideurs par mois au maximum. ¦ Escribimos a hasta 3.000 responsables al mes.
+60 ¦ See every day in your dashboard. ¦ Im Dashboard sehen Sie jeden Tag. ¦ Suivez chaque journée dans votre tableau de bord. ¦ Siga cada día desde su panel.
+61 ¦ Warm-up, sent emails, copy, replies and meetings on one screen. Included in both plans. ¦ Aufwärmphase, Versand, Texte, Antworten und Termine auf einem Bildschirm. In beiden Paketen enthalten. ¦ Préparation, envois, textes, réponses et rendez-vous sur un seul écran. Inclus dans les deux formules. ¦ Calentamiento, envíos, textos, respuestas y reuniones en una sola pantalla. Incluido en ambos planes.
+62 ¦ Your campaign ¦ Ihre Kampagne ¦ Votre campagne ¦ Su campaña
+63 ¦ Day 9, warm-up ¦ Tag 9, Aufwärmphase ¦ Jour 9, préparation ¦ Día 9, calentamiento
+64 ¦ Sample view ¦ Beispielansicht ¦ Exemple ¦ Vista de ejemplo
+65 ¦ Daily emails per account ¦ E-Mails pro Konto und Tag ¦ E-mails par compte et par jour ¦ Correos diarios por cuenta
+66 ¦ All 24 accounts have reached the limit. Sending starts in 6 days. ¦ Alle 24 Konten haben die Obergrenze erreicht. Noch 6 Tage bis zum Versand. ¦ Les 24 comptes ont atteint la limite. Envoi dans 6 jours. ¦ Las 24 cuentas han llegado al límite. El envío empieza en 6 días.
+67 ¦ Bar chart embossed in paper. The 14-day warm-up: 2, 4, 6, 8, 10, 12, 14, then 15 every day. Today is day 9. ¦ In Papier geprägtes Balkendiagramm. 14 Tage Aufwärmphase: 2, 4, 6, 8, 10, 12, 14, danach täglich 15. Heute ist Tag 9. ¦ Graphique gaufré dans le papier. 14 jours de préparation : 2, 4, 6, 8, 10, 12, 14, puis 15 par jour. Aujourd’hui, jour 9. ¦ Gráfico de barras en relieve sobre papel. Calentamiento de 14 días: 2, 4, 6, 8, 10, 12, 14 y después 15 al día. Hoy es el día 9.
+69 ¦ Email copy ¦ E-Mail-Texte ¦ Textes des e-mails ¦ Textos de los correos
+70 ¦ First email ¦ Erste E-Mail ¦ Premier e-mail ¦ Primer correo
+71 ¦ Approved by you ¦ Freigegeben ¦ Validé ¦ Aprobado
+72 ¦ Second email ¦ Zweite E-Mail ¦ Deuxième e-mail ¦ Segundo correo
+73 ¦ Awaiting your approval ¦ Wartet auf Freigabe ¦ En attente de validation ¦ Pendiente de aprobación
+74 ¦ Approval deadline: day 12 ¦ Letzter Freigabetag: Tag 12 ¦ Dernier jour de validation : jour 12 ¦ Último día para aprobar: día 12
+75 ¦ Emails sent ¦ Gesendet ¦ E-mails envoyés ¦ Correos enviados
+76 ¦ Starts on day 15 ¦ Ab Tag 15 ¦ Dès le jour 15 ¦ Desde el día 15
+77 ¦ Replies ¦ Antworten ¦ Réponses ¦ Respuestas
+78 ¦ Positive replies ¦ Positive Antworten ¦ Réponses positives ¦ Respuestas positivas
+79 ¦ Meetings ¦ Termine ¦ Rendez-vous ¦ Reuniones
+80 ¦ 3.000 envelopes ¦ 3.000 Umschläge ¦ 3.000 enveloppes ¦ 3.000 sobres
+81 ¦ 5.000 envelopes ¦ 5.000 Umschläge ¦ 5.000 enveloppes ¦ 5.000 sobres
+82 ¦ Choose your plan. ¦ Wählen Sie Ihr Paket. ¦ Choisissez votre formule. ¦ Elija su plan.
+83 ¦ How many decision makers do you want to reach each month? ¦ Wie viele Entscheider möchten Sie pro Monat erreichen? ¦ Combien de décideurs souhaitez-vous contacter par mois ? ¦ ¿A cuántos responsables quiere llegar cada mes?
+84 ¦ Up to 3.000 ¦ Bis zu 3.000 ¦ Jusqu’à 3.000 ¦ Hasta 3.000
+85 ¦ Starter ¦ Start ¦ Départ ¦ Inicio
+86 ¦ $1.000 first payment ¦ $1.000 erste Zahlung ¦ $1.000 au départ ¦ $1.000 primer pago
+87 ¦ then $750 a month ¦ danach $750 im Monat ¦ puis $750 par mois ¦ después $750 al mes
+88 ¦ Up to 5.000 ¦ Bis zu 5.000 ¦ Jusqu’à 5.000 ¦ Hasta 5.000
+89 ¦ Growth ¦ Wachstum ¦ Croissance ¦ Crecimiento
+90 ¦ $1.500 first payment ¦ $1.500 erste Zahlung ¦ $1.500 au départ ¦ $1.500 primer pago
+91 ¦ then $1.250 a month ¦ danach $1.250 im Monat ¦ puis $1.250 par mois ¦ después $1.250 al mes
+92 ¦ Move to Growth in the second sending month ¦ Im zweiten Versandmonat zu Wachstum wechseln ¦ Passer à Croissance au deuxième mois d’envoi ¦ Pasar a Crecimiento en el segundo mes de envío
+93 ¦ You pay $1.550 that month, then $1.250 a month. You decide on day 30. ¦ In diesem Monat zahlen Sie $1.550, danach $1.250 im Monat. Sie entscheiden an Tag 30. ¦ Vous payez $1.550 ce mois-là, puis $1.250 par mois. Vous décidez au jour 30. ¦ Ese mes paga $1.550 y después $1.250 al mes. Lo decide el día 30.
+94 ¦ $1.000 ¦ $1.000 ¦ $1.000 ¦ $1.000
+95 ¦ + VAT, first payment ¦ zzgl. MwSt., erste Zahlung ¦ HT, premier paiement ¦ + IVA, primer pago
+96 ¦ Covers setup, the 14-day warm-up and the first 30 days of sending. After that you pay $750 a month. ¦ Umfasst Einrichtung, 14 Tage Aufwärmphase und die ersten 30 Versandtage. Danach zahlen Sie $750 im Monat. ¦ Comprend la mise en place, les 14 jours de préparation et les 30 premiers jours d’envoi. Ensuite, vous payez $750 par mois. ¦ Cubre la puesta en marcha, los 14 días de calentamiento y los primeros 30 días de envío. Después paga $750 al mes.
+97 ¦ At the start ¦ Zu Beginn ¦ Au départ ¦ Al inicio
+98 ¦ $750 ¦ $750 ¦ $750 ¦ $750
+101 ¦ Total for the first 104 days ¦ Summe der ersten 104 Tage ¦ Total des 104 premiers jours ¦ Total de los primeros 104 días
+102 ¦ $2.500 ¦ $2.500 ¦ $2.500 ¦ $2.500
+103 ¦ + VAT ¦ zzgl. MwSt. ¦ HT ¦ + IVA
+104 ¦ Emails per month ¦ E-Mails pro Monat ¦ E-mails par mois ¦ Correos al mes
+105 ¦ 5.000-10.000 ¦ 5.000-10.000 ¦ 5.000-10.000 ¦ 5.000-10.000
+106 ¦ Domains ¦ Domains ¦ Noms de domaine ¦ Dominios
+107 ¦ Email accounts ¦ E-Mail-Konten ¦ Comptes e-mail ¦ Cuentas de correo
+108 ¦ Included ¦ Enthalten ¦ Inclus ¦ Incluido
+109 ¦ Request a call about this plan ¦ Gespräch zu diesem Paket anfragen ¦ Demander un appel pour cette formule ¦ Solicitar una llamada sobre este plan
+110 ¦ Prices are in US dollars and exclude VAT. A decision maker is one person who receives at least one email that month. ¦ Preise in US-Dollar, zzgl. MwSt. Ein Entscheider ist eine Person, die im jeweiligen Monat mindestens eine E-Mail erhält. ¦ Prix en dollars américains, hors TVA. Un décideur est une personne qui reçoit au moins un e-mail dans le mois. ¦ Precios en dólares estadounidenses, IVA no incluido. Un responsable es una persona que recibe al menos un correo ese mes.
+111 ¦ Close-up of the embossed stamp on the envelope, with sunlight falling diagonally across white paper. ¦ Nahaufnahme der geprägten Briefmarke. Sonnenlicht fällt schräg über das weiße Papier. ¦ Gros plan sur le timbre gaufré, sous une lumière oblique sur le papier blanc. ¦ Primer plano del sello en relieve, con el sol cruzando en diagonal el papel blanco.
+112 ¦ The first email goes out on day 15. ¦ Die erste E-Mail geht an Tag 15 raus. ¦ Le premier e-mail part au jour 15. ¦ El primer correo sale el día 15.
+113 ¦ All we need from you is a 15-minute call and your approval of the copy by day 12. ¦ Von Ihnen brauchen wir nur ein 15-minütiges Gespräch und die Textfreigabe bis Tag 12. ¦ Il nous faut seulement un appel de 15 minutes et votre validation des textes au plus tard au jour 12. ¦ De usted solo necesitamos una llamada de 15 minutos y su aprobación de los textos antes de terminar el día 12.
+115 ¦ Kick-off call ¦ Startgespräch ¦ Appel de lancement ¦ Llamada inicial
+116 ¦ You tell us who you want to sell to. It takes 15 minutes. ¦ Sie sagen uns, an wen Sie verkaufen möchten. Dauer: 15 Minuten. ¦ Vous nous dites à qui vous voulez vendre. Durée : 15 minutes. ¦ Nos cuenta a quién quiere vender. Dura 15 minutos.
+118 ¦ Domains and accounts are opened ¦ Domains und Konten werden eingerichtet ¦ Ouverture des domaines et des comptes ¦ Se abren los dominios y las cuentas
+119 ¦ Warm-up begins. Your own domain is not used. ¦ Die Aufwärmphase beginnt. Ihre eigene Domain wird nicht verwendet. ¦ La préparation commence. Votre propre domaine n’est pas utilisé. ¦ Empieza el calentamiento. No se usa su propio dominio.
+121 ¦ The list and copy are prepared ¦ Liste und Texte entstehen ¦ Préparation de la liste et des textes ¦ Se preparan la lista y los textos
+122 ¦ We find the decision makers and verify their addresses. ¦ Wir finden die Entscheider und prüfen ihre Adressen. ¦ Nous trouvons les décideurs et vérifions leurs adresses. ¦ Encontramos a los responsables y verificamos sus direcciones.
+124 ¦ You approve the copy ¦ Sie geben die Texte frei ¦ Vous validez les textes ¦ Usted aprueba los textos
+125 ¦ Day 12 is the deadline. ¦ Spätestens an Tag 12. ¦ Au plus tard au jour 12. ¦ El último día es el 12.
+127 ¦ Test emails are sent ¦ Testversand ¦ Envoi de test ¦ Envío de prueba
+128 ¦ Sending starts ¦ Der Versand beginnt ¦ Début des envois ¦ Empieza el envío
+130 ¦ Interim review ¦ Zwischenbilanz ¦ Bilan intermédiaire ¦ Revisión intermedia
+131 ¦ You decide whether to move to the larger plan. ¦ Sie entscheiden, ob Sie auf das größere Paket wechseln. ¦ Vous décidez de passer ou non à la formule supérieure. ¦ Decide si quiere pasar al plan superior.
+133 ¦ Report and new period ¦ Bericht und neuer Zeitraum ¦ Rapport et nouvelle période ¦ Informe y nuevo periodo
+134 ¦ No commitment. No guarantees either. ¦ Keine Bindung. Aber auch keine Garantie. ¦ Aucun engagement. Aucune garantie non plus. ¦ Sin permanencia. Tampoco damos garantías.
+135 ¦ Leaving ¦ Kündigung ¦ Résiliation ¦ Baja
+136 ¦ Tell us 7 days before the new month. For the first period, the last day is day 38. ¦ Geben Sie uns 7 Tage vor dem neuen Monat Bescheid. Im ersten Zeitraum ist Tag 38 der letzte Termin. ¦ Prévenez-nous 7 jours avant le nouveau mois. Pour la première période, le dernier jour est le jour 38. ¦ Avísenos 7 días antes del nuevo mes. En el primer periodo, el último día es el 38.
+137 ¦ Results ¦ Ergebnis ¦ Résultats ¦ Resultados
+138 ¦ We do not promise replies, meetings or sales. Results depend on your product and market. ¦ Antworten, Termine oder Verkäufe versprechen wir nicht. Das Ergebnis hängt von Ihrem Produkt und Markt ab. ¦ Nous ne promettons ni réponses, ni rendez-vous, ni ventes. Le résultat dépend de votre produit et de votre marché. ¦ No prometemos respuestas, reuniones ni ventas. El resultado depende de su producto y de su mercado.
+139 ¦ Sending limit ¦ Versandlimit ¦ Limite d’envoi ¦ Límite de envío
+140 ¦ One account sends at most 15 campaign emails a day. If more than 2% bounce, we stop sending and clean the list. ¦ Ein Konto sendet höchstens 15 Kampagnen-E-Mails am Tag. Kommen mehr als 2 % zurück, stoppen wir den Versand und bereinigen die Liste. ¦ Un compte envoie au plus 15 e-mails de campagne par jour. Au-delà de 2 % de retours, nous arrêtons l’envoi et nettoyons la liste. ¦ Cada cuenta envía como máximo 15 correos de campaña al día. Si se devuelve más del 2 %, paramos el envío y limpiamos la lista.
+141 ¦ Whose name are the emails sent in? ¦ In wessen Namen gehen die E-Mails raus? ¦ Au nom de qui partent les e-mails ? ¦ ¿En nombre de quién se envían los correos?
+142 ¦ Yours, from separate domains opened for this purpose. Every email shows who the sender is. ¦ In Ihrem, über eigene Domains, die dafür eingerichtet werden. Der Absender steht in jeder E-Mail. ¦ Au vôtre, depuis des domaines distincts ouverts à cet effet. L’expéditeur est indiqué dans chaque e-mail. ¦ En el suyo, desde dominios aparte abiertos para este fin. Cada correo indica quién lo envía.
+143 ¦ Who reads the replies? ¦ Wer liest die Antworten? ¦ Qui lit les réponses ? ¦ ¿Quién lee las respuestas?
+144 ¦ We read them every day and direct anyone who is interested to your calendar. You can see the replies in your dashboard too. ¦ Wir lesen sie täglich und leiten Interessenten zu Ihrem Kalender weiter. Im Dashboard sehen Sie die Antworten ebenfalls. ¦ Nous les lisons chaque jour et orientons les personnes intéressées vers votre agenda. Vous les voyez aussi dans votre tableau de bord. ¦ Las leemos cada día y dirigimos a los interesados a su calendario. Usted también las ve en su panel.
+145 ¦ Can the warm-up be shorter? ¦ Geht die Aufwärmphase auch kürzer? ¦ Peut-on raccourcir la préparation ? ¦ ¿Se puede acortar el calentamiento?
+146 ¦ No. If you want to send before a trade fair or a season, book the kick-off call at least 15 days ahead. ¦ Nein. Wenn Sie vor einer Messe oder Saison versenden möchten, planen Sie das Startgespräch mindestens 15 Tage vorher. ¦ Non. Pour un envoi avant un salon ou une saison, prévoyez l’appel de lancement au moins 15 jours avant. ¦ No. Si quiere enviar antes de una feria o temporada, haga la llamada inicial al menos 15 días antes.
+147 ¦ Do you also use phone or social media? ¦ Kontaktieren Sie auch per Telefon oder Social Media? ¦ Utilisez-vous aussi le téléphone ou les réseaux sociaux ? ¦ ¿También contactan por teléfono o redes sociales?
+148 ¦ No, we only send email. ¦ Nein, wir versenden nur E-Mails. ¦ Non, nous envoyons uniquement des e-mails. ¦ No, solo enviamos correos.
+149 ¦ Tell us who you want to sell to. ¦ Sagen Sie uns, an wen Sie verkaufen möchten. ¦ Dites-nous à qui vous voulez vendre. ¦ Díganos a quién quiere vender.
+150 ¦ In a 15-minute call we choose the right plan and start date together. ¦ In 15 Minuten legen wir gemeinsam das passende Paket und den Starttag fest. ¦ En 15 minutes, nous choisissons ensemble la formule et la date de départ. ¦ En una llamada de 15 minutos elegimos juntos el plan y la fecha de inicio.
+151 ¦ Full name ¦ Vor- und Nachname ¦ Nom et prénom ¦ Nombre y apellidos
+152 ¦ Enter your full name. ¦ Geben Sie Ihren Vor- und Nachnamen ein. ¦ Indiquez votre nom et votre prénom. ¦ Escriba su nombre y apellidos.
+153 ¦ Company ¦ Unternehmen ¦ Entreprise ¦ Empresa
+154 ¦ Enter your company name. ¦ Geben Sie Ihr Unternehmen ein. ¦ Indiquez le nom de votre entreprise. ¦ Escriba el nombre de su empresa.
+155 ¦ Work email ¦ Geschäftliche E-Mail ¦ E-mail professionnel ¦ Correo de trabajo
+156 ¦ Enter your email like this: name@company.com ¦ Geben Sie Ihre E-Mail in dieser Form ein: name@firma.de ¦ Indiquez votre e-mail sous cette forme : nom@entreprise.fr ¦ Escriba su correo con este formato: nombre@empresa.es
+157 ¦ Plan ¦ Paket ¦ Formule ¦ Plan
+158 ¦ Not decided yet ¦ Noch nicht entschieden ¦ Pas encore décidé ¦ Aún no lo he decidido
+159 ¦ Starter, up to 3.000 ¦ Start, bis zu 3.000 ¦ Départ, jusqu’à 3.000 ¦ Inicio, hasta 3.000
+160 ¦ Growth, up to 5.000 ¦ Wachstum, bis zu 5.000 ¦ Croissance, jusqu’à 5.000 ¦ Crecimiento, hasta 5.000
+161 ¦ Starter, then Growth from month two ¦ Start, ab Monat zwei Wachstum ¦ Départ, puis Croissance dès le deuxième mois ¦ Inicio y Crecimiento desde el segundo mes
+162 ¦ Who do you want to sell to? ¦ An wen möchten Sie verkaufen? ¦ À qui voulez-vous vendre ? ¦ ¿A quién quiere vender?
+163 ¦ Enter your target industry or country. ¦ Nennen Sie kurz Ihre Zielbranche oder Ihr Zielland. ¦ Indiquez le secteur ou le pays visé. ¦ Indique el sector o el país al que se dirige.
+164 ¦ Industry, country and job role are enough. ¦ Branche, Land und Position genügen. ¦ Le secteur, le pays et la fonction suffisent. ¦ Basta con el sector, el país y el cargo.
+165 ¦ Give your consent so that we can write to you. ¦ Bitte stimmen Sie zu, damit wir Ihnen schreiben können. ¦ Donnez votre accord pour que nous puissions vous écrire. ¦ Dé su consentimiento para que podamos escribirle.
+166 ¦ I have read the privacy notice (in Turkish) ¦ Ich habe die Datenschutzhinweise (auf Türkisch) gelesen ¦ J’ai lu la notice de confidentialité (en turc) ¦ He leído el aviso de privacidad (en turco)
+167 ¦ and agree to my details being processed as it describes. ¦ und stimme der dort beschriebenen Verarbeitung meiner Daten zu. ¦ et j’accepte le traitement de mes données qui y est décrit. ¦ y acepto que mis datos se traten como allí se describe.
+169 ¦ , Izmir, Türkiye ¦ , Izmir, Türkei ¦ , Izmir, Turquie ¦ , Esmirna, Turquía
+171 ¦ Prices are in US dollars and exclude VAT. ¦ Preise in US-Dollar, zzgl. MwSt. ¦ Prix en dollars américains, hors TVA. ¦ Precios en dólares estadounidenses, IVA no incluido.
+173 ¦ Privacy (in Turkish) ¦ Datenschutz (auf Türkisch) ¦ Confidentialité (en turc) ¦ Privacidad (en turco)
+title ¦ B2B email outreach: we write to decision makers in your name | Elvora Global ¦ B2B-E-Mail-Akquise: Wir schreiben Entscheider in Ihrem Namen an | Elvora Global ¦ Prospection B2B par e-mail : nous écrivons aux décideurs en votre nom | Elvora Global ¦ Prospección B2B por correo: escribimos a los responsables en su nombre | Elvora Global
+desc ¦ We find the decision makers, write your emails and send them in your name. The first email goes out on day 15. From $1.000 + VAT, no commitment. ¦ Wir finden die Entscheider, schreiben Ihre E-Mails und versenden sie in Ihrem Namen. Die erste geht an Tag 15 raus. Ab $1.000 zzgl. MwSt., ohne Bindung. ¦ Nous trouvons les décideurs, rédigeons vos e-mails et les envoyons en votre nom. Le premier part au jour 15. Dès $1.000 HT, sans engagement. ¦ Encontramos a los responsables, redactamos sus correos y los enviamos en su nombre. El primero sale el día 15. Desde $1.000 + IVA, sin permanencia.
+each ¦ Each account sends {n} emails today. ¦ Jedes Konto sendet heute {n} E-Mails. ¦ Chaque compte envoie {n} e-mails aujourd’hui. ¦ Cada cuenta envía hoy {n} correos.
+cov ¦ Covers setup, the 14-day warm-up and the first 30 days of sending. After that you pay {m} a month. ¦ Umfasst Einrichtung, 14 Tage Aufwärmphase und die ersten 30 Versandtage. Danach zahlen Sie {m} im Monat. ¦ Comprend la mise en place, les 14 jours de préparation et les 30 premiers jours d’envoi. Ensuite, vous payez {m} par mois. ¦ Cubre la puesta en marcha, los 14 días de calentamiento y los primeros 30 días de envío. Después paga {m} al mes.
+up ¦ Covers setup, the 14-day warm-up and the first 30 days of sending. In the month you move up, $300 of extra setup is added to the $1.250 fee. After that you pay $1.250 a month. ¦ Umfasst Einrichtung, 14 Tage Aufwärmphase und die ersten 30 Versandtage. Im Wechselmonat kommen zu $1.250 noch $300 für die Erweiterung hinzu, danach zahlen Sie $1.250 im Monat. ¦ Comprend la mise en place, les 14 jours de préparation et les 30 premiers jours d’envoi. Le mois du changement, $300 de mise en place s’ajoutent aux $1.250. Ensuite, vous payez $1.250 par mois. ¦ Cubre la puesta en marcha, los 14 días de calentamiento y los primeros 30 días de envío. El mes del cambio se suman $300 de ampliación a los $1.250. Después paga $1.250 al mes.
+then ¦ , then  ¦ , dann  ¦ , puis  ¦ , luego 
+sending ¦ Sending ¦ Wird gesendet ¦ Envoi en cours ¦ Enviando
+okh ¦ We have your request. ¦ Ihre Anfrage ist angekommen. ¦ Votre demande est bien arrivée. ¦ Hemos recibido su solicitud.
+okp ¦ We will write to your work email to arrange a day for the 15-minute call. ¦ Wir schreiben Ihnen per E-Mail, um einen Tag für das 15-minütige Gespräch zu vereinbaren. ¦ Nous vous écrirons pour fixer le jour de l’appel de 15 minutes. ¦ Le escribiremos a su correo de trabajo para fijar el día de la llamada de 15 minutos.
+fail ¦ Your request could not be sent. Try again or write to {a}. ¦ Ihre Anfrage konnte nicht gesendet werden. Versuchen Sie es erneut oder schreiben Sie an {a}. ¦ Votre demande n’a pas pu être envoyée. Réessayez ou écrivez à {a}. ¦ No se pudo enviar su solicitud. Inténtelo de nuevo o escriba a {a}.
+lang ¦ Language ¦ Sprache ¦ Langue ¦ Idioma
