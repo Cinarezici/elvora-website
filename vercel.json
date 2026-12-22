@@ -5,6 +5,13 @@
   "outputDirectory": ".",
   "routes": [
     {
+      "src": "^/b2b/img/.*",
+      "headers": {
+        "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"
+      },
+      "continue": true
+    },
+    {
       "src": "/assets/(.*)",
       "dest": "/assets/$1"
     },
