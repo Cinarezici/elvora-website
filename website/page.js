@@ -8,6 +8,20 @@ menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false});
 document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;$('summary',menu).focus()}});
 
+// ilk ekrandaki telefonlar: parmakla geçilir, ortadaki öne çıkar, yandakine dokununca ortaya gelir
+const sira=$('.uclu'),cepler=$$('.cep',sira),noktalar=$$('.hangi i');let secili=3,bekle=0;
+const orta=k=>k.offsetLeft+k.offsetWidth/2-sira.clientWidth/2;
+const diz=()=>{bekle=0;if(!sira.clientWidth)return;
+  const x=sira.scrollLeft,uz=cepler.map(k=>Math.abs(orta(k)-x)),adim=cepler[0].offsetWidth+12;
+  cepler.forEach((k,i)=>k.style.transform=`translateY(${Math.min(1,uz[i]/adim)*34}px)`);
+  const y=uz.indexOf(Math.min(...uz));if(y!==secili){noktalar[secili].className='';noktalar[y].className='on';secili=y;$('.hangi b').textContent=cepler[y].dataset.ad}
+};
+const git=(i,behavior)=>sira.scrollTo({left:orta(cepler[i]),behavior});
+sira.addEventListener('scroll',()=>{bekle=bekle||requestAnimationFrame(diz)},{passive:true});
+sira.addEventListener('click',e=>{const i=cepler.indexOf(e.target.closest('.cep'));if(i>=0&&i!==secili)git(i,sakin.matches?'auto':'smooth')});
+sira.addEventListener('keydown',e=>{const y={ArrowLeft:-1,ArrowRight:1}[e.key];if(!y)return;e.preventDefault();git(Math.max(0,Math.min(cepler.length-1,secili+y)),sakin.matches?'auto':'smooth')});
+new ResizeObserver(()=>{if(sira.clientWidth){git(secili,'instant');diz()}}).observe(sira);
+
 // filmler: yalnız ekrandayken oynar, ziyaretçi durdurabilir
 const dar=innerWidth<700,tasarruf=navigator.connection&&navigator.connection.saveData;
 const filmKur=k=>{

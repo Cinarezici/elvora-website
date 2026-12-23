@@ -71,7 +71,7 @@ img,video{display:block}
 .kayaci .film{aspect-ratio:16/9;width:min(1100px,100% - 2*var(--pad));border-radius:18px 18px 0 0}
 .kayaci .film img,.kayaci .film video{object-position:50% 0}
 
-.cep,.uclu,.kaydir{display:none}.altisi{display:contents}
+.cep,.uclu,.hangi,.kaydir{display:none}.altisi{display:contents}
 
 /* sakin bölümler */
 .bolum{padding:clamp(68px,8.2vw,124px) var(--pad)}.gri{background:var(--grey)}
@@ -157,9 +157,11 @@ footer{padding:24px var(--pad) 32px;display:flex;align-items:center;gap:4px 32px
   .kahraman{padding-top:36px;overflow:hidden}.kahraman .film,.kahraman figcaption{display:none}
   .kahraman .lead{margin-top:14px}.kahraman .lead br{display:none}.kahraman .lead a{display:block;text-wrap:balance}.kahraman .acts{margin-top:20px;column-gap:20px}
   .kahraman figure{width:auto;margin:34px 0 0}
-  .uclu{display:flex;justify-content:center;align-items:flex-end;gap:12px;height:min(108vw,460px);overflow:hidden;border-bottom:1px solid var(--line)}
-  .uclu .cep{width:min(62vw,270px);height:calc(100% - 34px)}.uclu .cep:nth-child(2){height:100%}
-
+  .uclu{--g:min(62vw,270px);position:relative;display:flex;gap:12px;height:min(108vw,460px);padding:0 calc(50% - var(--g)/2);overflow:auto hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border-bottom:1px solid var(--line)}
+  .uclu::-webkit-scrollbar{display:none}.uclu:focus-visible{outline-offset:-3px}
+  .uclu .cep{width:var(--g);height:100%;scroll-snap-align:center;scroll-snap-stop:always}
+  .hangi{display:block;text-align:center;padding-top:16px}.hangi b{display:block;font-size:17px;font-weight:600}
+  .hangi span{display:flex;justify-content:center;gap:8px;margin-top:10px}.hangi i{width:7px;height:7px;border-radius:50%;background:#c4c4ca;transition:background .2s}.hangi .on{background:var(--ink)}
   .isler{padding-top:60px}.isler>h2{padding-bottom:28px}
   .karolar{display:block;padding:0}
   .karo{padding-top:44px}.karo+.karo{margin-top:10px}
