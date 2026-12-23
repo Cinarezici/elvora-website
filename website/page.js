@@ -27,7 +27,7 @@ const basla=()=>$$('.film').forEach(filmKur);
 document.readyState==='complete'?basla():addEventListener('load',basla);
 
 // karodaki site kendi içinde kayar: farede CSS yapar, dokunmatikte ekrana ilk girişte bir kez
-if(!matchMedia('(hover:hover)').matches){
+if(!dar&&!matchMedia('(hover:hover)').matches){
   const g=new IntersectionObserver(a=>a.forEach(e=>{if(!e.isIntersecting)return;g.unobserve(e.target);
     e.target.addEventListener('transitionend',()=>e.target.classList.remove('kaydi'),{once:true});e.target.classList.add('kaydi')}),{threshold:.9});
   $$('.ekran').forEach(k=>g.observe(k));
