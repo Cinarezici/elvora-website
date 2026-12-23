@@ -15,10 +15,8 @@
       "src": "^/website/$",
       "dest": "/website/index.html"
     },
-    { "src": "^/website/(sade|marka|tabela)$", "status": 308, "headers": { "Location": "/website/$1/" } },
-    { "src": "^/website/(sade|marka|tabela)/$", "dest": "/website/$1/index.html" },
     {
-      "src": "^/website/ortak/.*",
+      "src": "^/website/img/.*",
       "headers": {
         "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"
       },
