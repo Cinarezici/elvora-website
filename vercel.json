@@ -5,6 +5,24 @@
   "outputDirectory": ".",
   "routes": [
     {
+      "src": "^/website$",
+      "status": 308,
+      "headers": {
+        "Location": "/website/"
+      }
+    },
+    {
+      "src": "^/website/$",
+      "dest": "/website/index.html"
+    },
+    {
+      "src": "^/website/(img|font)/.*",
+      "headers": {
+        "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"
+      },
+      "continue": true
+    },
+    {
       "src": "^/b2b$",
       "status": 308,
       "headers": {

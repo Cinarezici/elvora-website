@@ -1,0 +1,86 @@
+.bulunma{padding:var(--bosluk) var(--kenar)}
+.bulunma .b-giris{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px clamp(32px,6vw,112px);align-items:end}
+.bulunma .b-tanim{display:grid;gap:18px}
+.bulunma .b-sahne{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(400px,460px) minmax(0,1fr);gap:36px clamp(56px,6vw,104px);align-items:start;margin-top:clamp(56px,6vw,96px)}
+.bulunma .b-hat{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none;overflow:visible}
+.bulunma .b-hat path{fill:none;stroke:var(--isaret);stroke-width:1.5;stroke-linecap:round}
+.bulunma .b-hat path.b-uc{stroke-width:3}
+.bulunma .b-hat path.b-ciz{stroke-dasharray:1;stroke-dashoffset:0;animation:b-ciz .55s var(--yay)}
+@keyframes b-ciz{from{stroke-dashoffset:1}}
+
+.bulunma .b-kunye{grid-column:2;grid-row:1;background:var(--gece);color:#fff;border-radius:10px;padding:26px 0 24px}
+.bulunma .b-kunye h3{padding:0 24px 16px}
+.bulunma .b-satir{display:grid;grid-template-columns:118px minmax(0,1fr) auto;align-items:center;gap:0 12px;width:100%;min-height:54px;padding:4px 24px;border:0;background:transparent;text-align:left;font-size:17px;line-height:1.25;transition:background .2s,color .2s}
+.bulunma button.b-satir:not(.secili):hover{background:rgba(255,255,255,.08)}
+.bulunma .b-satir label,.bulunma .b-ad{font-size:15px;color:#b9c4dd}
+.bulunma .b-satir input,.bulunma .b-satir select{width:100%;min-width:0;min-height:44px;padding:0;border:0;border-bottom:1px solid #7f8fb5;border-radius:0;background:transparent;color:inherit;text-overflow:ellipsis}
+.bulunma .b-satir select{appearance:none;cursor:pointer;padding-right:20px;background:no-repeat right 2px center/11px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23b9c4dd' stroke-width='1.8'/%3E%3C/svg%3E")}
+.bulunma .b-satir option{color:var(--gece);background:#fff}
+.bulunma .b-satir input::placeholder{color:#b9c4dd;opacity:1}
+.bulunma .b-alan{font-size:13px;color:#a3b0cd}
+.bulunma .b-satir.secili{background:#fff;color:var(--gece)}
+.bulunma .b-satir.secili label,.bulunma .b-satir.secili .b-ad,.bulunma .b-satir.secili .b-alan,.bulunma .b-satir.secili input::placeholder{color:var(--soluk)}
+.bulunma .b-satir.secili{box-shadow:inset 4px 0 var(--isaret),inset -4px 0 var(--isaret)}
+.bulunma .b-satir :is(input,select):focus-visible{outline:0;border-bottom:2px solid var(--isaret)}
+.bulunma button.b-satir:focus-visible{outline-offset:-3px}
+.bulunma .b-dip{padding:18px 24px 0;font-size:15px;line-height:1.45;color:#b9c4dd}
+
+.bulunma figcaption{font-size:16px;font-weight:600;margin-bottom:16px}
+.bulunma mark{background:transparent;color:inherit;cursor:pointer;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background .2s,box-shadow .2s}
+.bulunma mark:hover{background:var(--sis)}
+.bulunma mark.secili{background:#fbd9d3;box-shadow:0 0 0 2px #fbd9d3}
+.bulunma :is(.b-arama,.b-yanit){padding-top:32px;min-width:0}
+.bulunma .b-arama{grid-column:1;grid-row:1}
+.bulunma .b-sorgu{padding:13px 20px;border:1.5px solid var(--cizgi);border-radius:99px;font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+.bulunma .b-sonuc{margin-top:26px;overflow-wrap:anywhere}
+.bulunma .b-kaynak{display:flex;align-items:center;gap:12px;font-size:16px;line-height:1.3}
+.bulunma .b-kaynak b{font-weight:500}
+.bulunma .b-kaynak small{display:block;font-size:14px;color:var(--soluk)}
+.bulunma .b-harf{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gece);color:#fff;font-weight:600}
+.bulunma .b-baslik{margin-top:12px;font-size:23px;line-height:1.34;font-weight:500;color:#1f3f9e;font-stretch:92%}
+.bulunma .b-ozet{margin-top:8px;font-size:17px;line-height:28px}
+.bulunma .b-digerleri{display:grid;gap:10px;margin-top:30px}
+.bulunma .b-digerleri i{height:10px;border-radius:5px;background:var(--sis)}
+.bulunma .b-digerleri i:nth-child(1){width:62%;height:14px}.bulunma .b-digerleri i:nth-child(3){width:84%}
+.bulunma .b-yanit{grid-column:3;grid-row:1;overflow-wrap:anywhere}
+.bulunma .b-soru{margin-left:auto;width:fit-content;max-width:92%;padding:14px 18px;border-radius:18px 18px 4px 18px;background:var(--sis);font-size:17px;line-height:25px}
+.bulunma .b-cevap{margin-top:24px;font-size:19px;line-height:31px}
+.bulunma .b-ref{margin-top:14px;font-size:15px;color:var(--soluk)}
+.bulunma .b-uyari{grid-column:1/-1;font-size:16px;color:var(--soluk);text-align:center}
+
+.bulunma .b-dokum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(32px,4.4vw,80px);margin-top:clamp(80px,9vw,144px)}
+.bulunma .b-dokum>h3{grid-column:1/3;font-size:clamp(28px,3.3vw,52px);line-height:1.06;max-width:15em}
+.bulunma .b-soz{align-self:end}
+.bulunma .b-dokum>div{margin-top:clamp(44px,4.6vw,72px);padding-top:20px;border-top:2px solid var(--gece)}
+.bulunma h4{font-size:clamp(20px,1.5vw,24px);font-weight:600;line-height:1.25;letter-spacing:-.01em}
+.bulunma dl{display:grid;gap:22px;margin-top:24px}
+.bulunma dt{font-weight:600;font-size:17px}
+.bulunma dd{margin-top:2px;color:var(--soluk);font-size:17px;line-height:1.45}
+
+@media (max-width:1180px){
+  .bulunma .b-giris{grid-template-columns:1fr}
+  .bulunma .b-sahne{grid-template-columns:1fr 1fr;align-items:start;gap:36px 48px}
+  .bulunma .b-kunye{grid-column:1/-1;grid-row:1}
+  .bulunma .b-arama{grid-column:1;grid-row:2}.bulunma .b-yanit{grid-column:2;grid-row:2}
+  .bulunma .b-hat{display:none}
+  .bulunma :is(.b-arama,.b-yanit){padding-top:0}
+}
+@media (max-width:720px){
+  .bulunma .b-sahne{grid-template-columns:minmax(0,1fr);gap:28px}
+  .bulunma .b-kunye{margin:0 calc(var(--kenar)*-1);border-radius:0;padding:20px 0 18px}
+  .bulunma .b-kunye h3{padding:0 var(--kenar) 8px}
+  .bulunma .b-satir{grid-template-columns:104px minmax(0,1fr);min-height:46px;padding:1px var(--kenar)}
+  .bulunma .b-alan{display:none}
+  .bulunma .b-dip{padding:12px var(--kenar) 0}
+  .bulunma .b-arama,.bulunma .b-yanit{grid-column:1;grid-row:auto}
+  .bulunma .b-digerleri{display:none}
+  .bulunma figcaption{margin-bottom:12px}
+  .bulunma .b-sonuc{margin-top:18px}
+  .bulunma .b-baslik{font-size:21px}
+  .bulunma .b-cevap{font-size:18px;line-height:29px;margin-top:18px}
+  .bulunma .b-uyari{text-align:left}
+  .bulunma .b-dokum{grid-template-columns:minmax(0,1fr)}
+  .bulunma .b-dokum>h3{grid-column:1}
+  .bulunma .b-soz{margin-top:18px}
+  .bulunma .b-genis{display:none}
+}

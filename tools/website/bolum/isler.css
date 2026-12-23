@@ -1,0 +1,171 @@
+/* ---- isler: Kayaden ve Kayacı önde, altı iş kendi renginde ---- */
+.isler .bas{padding:var(--bosluk) var(--kenar) clamp(40px,5vw,72px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,88px);align-items:end}
+.isler img{height:auto}
+.isler h4{font-weight:600;font-stretch:84%;font-size:clamp(22px,2vw,30px);line-height:1.14;letter-spacing:-.018em}
+.isler .kayaden h3,.isler .kayaci h3,.isler .ortak h3{font-size:clamp(38px,5.6vw,88px);line-height:1;letter-spacing:-.028em}
+.isler .son{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;margin-top:18px}
+.isler .son a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.isler .durum{padding:3px 10px;border:1.5px solid currentColor;border-radius:4px;font-size:15px;font-weight:600;line-height:1.4}
+.isler .tel{border:clamp(4px,.45vw,7px) solid #060b14;border-radius:clamp(18px,2.1vw,34px);background:#060b14}
+
+/* film: poster bir resim, video ancak görününce kurulur */
+.isler .film{position:relative;overflow:hidden;aspect-ratio:16/10;background:#0c1a2a}
+.isler .film img,.isler .film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.isler .film video{opacity:0}
+.isler .film video.hazir{opacity:1}
+.isler .film button{position:absolute;right:clamp(12px,2vw,32px);bottom:clamp(12px,2vw,32px);z-index:1;min-height:44px;padding:0 18px;border:0;border-radius:6px;background:#0c1a2a;color:#fff;font-size:16px;font-weight:600;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+.isler .film button:hover{background:#1c3049}
+
+/* Kayaden: koyu, film kenardan kenara */
+.isler .kayaden{background:#0c1a2a;color:#f3f6fa}
+.isler .kd-bas{padding:clamp(56px,7vw,112px) var(--kenar) clamp(36px,4.4vw,68px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,88px);align-items:end}
+.isler .kayaden .film{max-height:calc(100svh - var(--bar));width:100%}
+.isler .kd-cift{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.4vw,40px);padding:0 var(--kenar) var(--bosluk)}
+.isler .kd-cift img{width:100%;border-radius:8px}
+.isler .kd-cift figcaption{color:#c3cfdd}
+.isler .kd-alt{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,104px);padding-left:var(--kenar);padding-bottom:clamp(56px,6vw,96px)}
+.isler .kd-tel{margin-top:clamp(-150px,-9vw,-60px);position:relative;z-index:1}
+.isler .kd-tel .tel{width:min(100%,300px)}
+.isler .kd-tel p{margin-top:28px;max-width:22em}
+.isler .diller{padding-top:clamp(56px,6vw,96px)}
+.isler .dil-kare{position:relative;margin-top:24px;aspect-ratio:16/10;overflow:hidden;border-radius:10px 0 0 10px;background:#13263b}
+.isler .dil-kare img{width:100%;height:100%;object-fit:cover}
+.isler .dil-sec{display:none}
+.isler .dil-not{margin-top:14px;padding-right:var(--kenar);color:#c3cfdd}
+html:not(.js) .isler .dil-kare{aspect-ratio:auto}
+.js .isler .dil-kare img{position:absolute;inset:0;display:none}
+.js .isler .dil-kare img.dip{display:block;z-index:1}
+.js .isler .dil-kare img.ust-kat{display:block;z-index:2;animation:isler-ac .7s var(--yay) both}
+.js .isler .dil-kare img.ust-kat[data-dil=ar]{--n:inset(0 0 0 100%)}
+@keyframes isler-ac{from{clip-path:var(--n,inset(0 100% 0 0))}to{clip-path:inset(0)}}
+.js .isler .dil-sec{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:14px}
+.isler .dil-sec button{min-height:48px;padding:0;border:0;background:none;color:#c3cfdd;font-size:19px;box-shadow:inset 0 -3px transparent}
+.isler .dil-sec button:hover{color:#fff}
+.isler .dil-sec [aria-pressed=true]{color:#fff;font-weight:600;box-shadow:inset 0 -3px var(--isaret)}
+
+/* ortak makineler: iki sitenin rengi ortada buluşur */
+.isler .ortak{background:linear-gradient(90deg,#122840 50%,#f6f6f2 50%);padding:clamp(48px,5vw,80px) 0 clamp(44px,4.4vw,68px)}
+.isler .ortak h3{display:grid;grid-template-columns:1fr 1fr;font-size:clamp(27px,4vw,64px)}
+.isler .ortak h3 span{padding:0 clamp(12px,1.6vw,26px)}
+.isler .ortak h3 span:first-child{color:#fff;text-align:right}
+.isler .havuz{display:grid;grid-template-columns:minmax(0,1fr) clamp(250px,21vw,320px) minmax(0,1fr);gap:clamp(20px,3.4vw,56px);align-items:center;padding:clamp(28px,3vw,48px) var(--kenar)}
+.isler .alan-adi{font-weight:600;margin-bottom:12px}
+.isler .havuz b{font-weight:600}
+.isler .liste-kd{color:#fff}
+.isler .liste-kd li{border-top:1px solid rgba(255,255,255,.28)}
+.isler .liste-kd ul{border-bottom:1px solid rgba(255,255,255,.28)}
+.isler .liste-kd li div{display:flex;gap:16px;align-items:center;padding:8px 0;min-height:76px}
+.isler .liste-kd img{flex:none;width:80px;height:60px;object-fit:cover;border-radius:4px}
+.isler .liste-kd p{display:flex;flex:1;flex-wrap:wrap;gap:0 16px;justify-content:space-between;line-height:1.3}
+.isler .liste-kc ul{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.isler .liste-kc li{background:#e7e4dc;border-radius:12px}
+.isler .liste-kc li div{height:100%;background:#fff;border-radius:12px;padding:10px 14px 14px}
+.isler .liste-kc img{width:104px;height:78px;object-fit:cover;margin:0 auto 6px}
+.isler .liste-kc p{text-align:center;line-height:1.3;font-size:16px}
+.isler .liste-kc span{display:block;color:var(--soluk)}
+.isler .yeni div{opacity:0;visibility:hidden}
+.isler .ekli .yeni div{opacity:1;visibility:visible;transition:opacity .3s,transform .75s var(--yay)}
+.isler .liste-kd .yeni div{transform:translateX(38%)}
+.isler .liste-kc .yeni div{transform:translateX(-90%)}
+.isler .ekli .yeni div{transform:none}
+.isler .ekli .liste-kc .yeni div{box-shadow:0 0 0 3px var(--isaret)}
+.isler .ekli .liste-kd .yeni div{box-shadow:inset 4px 0 var(--isaret);padding-left:16px}
+.isler .ekle{position:relative;z-index:1;background:#fff;border-radius:10px;padding:18px 20px 20px;box-shadow:0 0 0 1px var(--cizgi);text-align:center;line-height:1.35}
+.isler .ek-ust{padding-bottom:12px;border-bottom:1px solid var(--cizgi);color:var(--soluk);font-size:16px}
+.isler .ekle img{width:180px;margin:10px auto 8px}
+.isler .ekle .dugme{width:100%;margin-top:16px}
+html:not(.js) .isler .ekle .dugme{display:none}
+.isler .ort-not{display:grid;grid-template-columns:1fr 1fr;font-size:17px}
+.isler .ort-not p{padding:0 clamp(24px,3.4vw,56px) 0 var(--kenar)}
+.isler .ort-not p:first-child{color:#fff}
+.isler .ort-not p+p{padding:0 var(--kenar) 0 clamp(24px,3.4vw,56px)}
+
+/* Kayacı: açık, film sola yaslı, harita zemine karışır */
+.isler .kayaci{background:#e8eaec;padding-bottom:var(--bosluk);overflow:clip}
+.isler .kc-ust{display:grid;grid-template-columns:minmax(0,66fr) minmax(0,34fr);align-items:end;background:#f6f6f2;padding:clamp(40px,5vw,80px) 0 clamp(56px,7vw,120px)}
+.isler .kayaci .film{border-radius:0 10px 10px 0}
+.isler .kc-soz{padding:0 var(--kenar) 0 clamp(28px,3.4vw,56px)}
+.isler .kc-soz .on{margin:24px 0 14px;font-size:clamp(18px,1.4vw,22px)}
+.isler .kc-alt{display:grid;grid-template-columns:minmax(0,16.5vw) minmax(0,1fr) minmax(0,38vw);gap:0 clamp(24px,3vw,52px);padding:0 var(--kenar);align-items:end}
+.isler .harita{grid-column:1/-1;grid-row:1;margin-inline:calc(-1*var(--kenar))}
+.isler .harita img{width:100%}
+.isler .harita figcaption{margin:16px var(--kenar) 0 calc(var(--kenar) + 16.5vw + clamp(24px,3vw,52px))}
+.isler .kc-alt .tel{grid-column:1;grid-row:2;align-self:start;margin-top:-6vw}
+.isler .parkur{grid-column:2/4;grid-row:2;margin-top:clamp(48px,6vw,96px);margin-right:calc(-1*var(--kenar))}
+.isler .parkur img{width:100%;border-radius:10px 0 0 10px}
+.isler figcaption{margin-top:16px;max-width:34em;color:#3d4a68}
+
+/* altı iş: varsayılan hâli alt alta, her biri kendi zemininde */
+.isler .altili{--z:#223be5;--y:#fff}
+.isler .alt-soz{padding:48px var(--kenar) 0;max-width:none}
+.isler .altili{background:var(--z);color:var(--y)}
+.isler .adlar{display:none}
+.isler .is{background:var(--z);color:var(--y);padding:56px var(--kenar) 72px}
+.isler .is h3{font-size:clamp(34px,9.6vw,64px);line-height:1}
+.isler .kareler{position:relative;margin-top:26px;padding-bottom:23vw}
+.isler .kareler .buyuk{width:calc(100% + var(--kenar));max-width:none;border-radius:8px 0 0 8px}
+.isler .kareler .tel{position:absolute;left:0;bottom:0;width:25vw}
+.isler .soz{margin-top:26px}
+.isler .soz p+p{margin-top:14px}
+.isler .soz b{display:block;font-weight:600}
+.isler .cumle{font-size:clamp(19px,1.5vw,23px);line-height:1.4}
+
+@media (min-width:1000px){
+  .js .isler .altili{transition:background-color .55s ease,color .35s ease;padding:clamp(56px,4.4vw,88px) 0 clamp(56px,5vw,96px)}
+  .js .isler .alt-soz{padding-top:0}
+  .js .isler .vitrin{display:grid;grid-template-columns:minmax(0,33vw) minmax(0,1fr);gap:clamp(24px,3vw,56px);padding:clamp(24px,2.6vw,44px) var(--kenar) 0}
+  .js .isler .adlar{display:flex;flex-direction:column;align-items:flex-start}
+  .js .isler .adlar button{border:0;background:none;padding:.13em 0;min-height:44px;font-size:clamp(40px,4.9vw,92px);line-height:1.06;letter-spacing:-.03em;font-weight:400;font-stretch:75%;text-align:left;white-space:nowrap;transition:font-stretch .45s var(--yay),font-weight .45s var(--yay)}
+  .js .isler .adlar [aria-selected=true]{font-weight:700;font-stretch:96%}
+  .js .isler .altili :focus-visible{outline-color:currentColor}
+  .js .isler .sahneler{display:grid;justify-self:end;width:100%;max-width:max(560px,calc((100svh - 450px)*1.6))}
+  .js .isler .is{grid-area:1/1;padding:0;background:none;visibility:hidden;opacity:0;transition:opacity .3s,visibility 0s .3s;position:relative}
+  .js .isler .is.secili{visibility:visible;opacity:1;transition:opacity .45s;z-index:1}
+  .js .isler .is h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .js .isler .kareler{margin:0;padding:0}
+  .js .isler .kareler .buyuk{width:100%;border-radius:8px}
+  .js .isler .kareler .tel{left:clamp(16px,2vw,36px);bottom:auto;top:64%;width:21%;transform:translateY(28px);transition:transform .7s var(--yay)}
+  .js .isler .secili .tel{transform:none}
+  .js .isler .soz{margin:clamp(20px,2vw,32px) 0 0 calc(21% + clamp(40px,4vw,72px));min-height:clamp(210px,17vw,300px)}
+}
+@media (max-width:999px){
+  .js .isler .altili{background:var(--z)!important}
+}
+@media (max-width:860px){
+  .isler .bas,.isler .kd-bas{grid-template-columns:1fr}
+  .isler .kd-alt{grid-template-columns:1fr;gap:0}
+  .isler .kd-tel{display:grid;grid-template-columns:42vw 1fr;gap:18px;align-items:end;padding-right:var(--kenar);margin-top:-28px}
+  .isler .kd-tel p{margin:0;font-size:16px}
+  .isler .ortak{padding-top:56px}
+  .isler .havuz{grid-template-columns:1fr 1fr;gap:28px 0;padding:28px 0 32px;align-items:start}
+  .isler .ekle{grid-column:1/-1;grid-row:1;width:min(76vw,320px);margin:auto}
+  .isler .ekle img{width:120px}
+  .isler .liste-kd{padding:0 14px 0 var(--kenar)}
+  .isler .liste-kc{padding:0 var(--kenar) 0 14px}
+  .isler .alan-adi{font-size:15px;overflow-wrap:anywhere}
+  .isler .liste-kd li div{gap:10px;min-height:72px}
+  .isler .liste-kd img{width:48px;height:44px}
+  .isler .liste-kd p,.isler .liste-kc p{display:block;font-size:14px;line-height:1.25}
+  .isler .liste-kd span{display:block}
+  .isler .liste-kc ul{gap:8px}
+  .isler .liste-kc li div{padding:6px 4px 10px}
+  .isler .liste-kc img{width:60px;height:45px;margin-bottom:4px}
+  .isler .ort-not p,.isler .ort-not p+p{font-size:15px;padding:0 14px 0 var(--kenar)}
+  .isler .ort-not p+p{padding:0 var(--kenar) 0 14px}
+  .isler .kc-ust{grid-template-columns:1fr;padding:48px 0 40px}
+  .isler .kayaci .film{border-radius:0;grid-row:2;margin-top:28px}
+  .isler .kc-soz{padding:0 var(--kenar)}
+  .isler .kc-alt{display:block}
+  .isler .harita img{height:104vw;object-fit:cover;object-position:63% 0}
+  .isler .harita figcaption{margin:14px var(--kenar) 0}
+  .isler .kc-alt .tel{width:46vw;margin:32px auto 0}
+  .isler .parkur{margin-top:36px}
+  .isler .parkur img{width:calc(100% - var(--kenar));height:78vw;object-fit:cover;object-position:8% 0}
+  .isler .parkur figcaption{padding-right:var(--kenar);font-size:16px}
+  .isler .kd-cift{grid-template-columns:1fr;gap:32px}
+}
+
+/* Gold karesinde başlık solda durur, telefon sağa geçer */
+.isler #sahne-gold .kareler .tel{left:auto;right:var(--kenar)}
+@media (min-width:1000px){.js .isler #sahne-gold .kareler .tel{left:auto;right:clamp(16px,2vw,36px);top:12%}}
+@media (max-width:359px){.isler .ortak .alan-adi{font-size:13px;overflow-wrap:anywhere}.isler .liste-kc{min-width:0}}
