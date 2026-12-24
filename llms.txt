@@ -1,0 +1,30 @@
+# Elvora Global
+
+> İzmir merkezli Elvora Global, firmalara özel web sitesi yapar. Her site yönetici paneliyle gelir, panel için ek ücret istenmez. Siteye isteğe bağlı yapay zekâ asistanı eklenir, SEO ve GEO çalışması teslim listesiyle verilir.
+
+## Web sitesi hizmeti
+- [Web sitesi, asistan ve talep takvimi](https://elvoraglobal.com/website/): Hizmetin tamamı, yapılan siteler, denenebilir panel ve takvim örneği, sık sorulan sorular.
+
+Nasıl çalışır:
+- Asistan ziyaretçinin sorusunu işletmenin verdiği bilgiyle yanıtlar, tarihi ve ihtiyacı sorar, talep formuna ya da WhatsApp'a yönlendirir. Randevuyu kendisi vermez.
+- Talep ad, telefon, tarih ve kişi sayısıyla yönetici paneline düşer.
+- İşletme onaylayınca iş takvime kendiliğinden yazılır. Aynı yer, gün ve saate ikinci onay verilmez.
+- Yazı, fotoğraf, ürün ve talepler işletmenin kendi kontrolündedir.
+- Teslim listesi, takvim ve fiyat işe başlamadan yazılır. Teslimden sonra 90 gün destek verilir.
+- Google sıralaması için söz verilmez.
+
+## Yayındaki siteler
+- [Rüya Gibi Organizasyon](https://ruyagibiorganizasyon.com/): Antalya, düğün, nişan ve kına organizasyonu
+- [Kayaden Makine](https://kayaden.com): Mersin, endüstriyel parça imalatı, 8 dil
+- [Kayacı Makine](https://kayacimakine.com.tr): Mersin, CNC işleme, 7 dil
+- [EMICAS Group](https://emicasgroup.com/tr/): tarım ve dış ticaret, 4 dil
+- [Beyaz Saray](https://beyazsaraydugunsalonu.com/): Antalya, düğün salonu
+- [Aksa Türkiye](https://aksailahigrubu.com/): ilahi grubu ve semazen ekibi
+
+## İletişim
+- E-posta: cinar@elvoraglobal.com
+- [Görüşme formu](https://elvoraglobal.com/website/#form)
+
+## Diğer
+- [Ana site](https://elvoraglobal.com/)
+- [B2B hizmeti](https://elvoraglobal.com/b2b/)
