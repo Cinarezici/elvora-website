@@ -238,10 +238,26 @@ footer{padding:24px var(--pad) 32px;display:flex;align-items:center;gap:4px 32px
 @media (max-width:899px){
   .genis{display:none}.bar{gap:12px}.bar .btn{margin-left:auto;min-height:44px;padding-inline:17px}.bar{--bar:56px}html{--bar:56px}
   .menu{display:block;margin-right:-10px}.menu summary{list-style:none;width:44px;height:44px;display:grid;place-items:center;cursor:pointer}.menu summary::-webkit-details-marker{display:none}
-  .menu summary span{width:19px;height:9px;border:solid var(--ink);border-width:1.6px 0;transition:height .2s}
-  .menu[open] summary span{height:0;border-top-width:0}
-  .menu nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px var(--pad) 24px}
-  .menu nav a{display:block;font:600 26px/1.2 Inter,sans-serif;color:var(--ink);padding:12px 0}
+  .menu summary span{position:relative;width:20px;height:10px}.menu summary span::before,.menu summary span::after{content:"";position:absolute;left:0;right:0;height:1.7px;border-radius:2px;background:var(--ink);transition:transform .38s cubic-bezier(.3,0,.1,1)}.menu summary span::before{top:0}.menu summary span::after{bottom:0}
+  .menu[open]:not(.gidiyor) summary span::before{transform:translateY(4.15px) rotate(45deg)}.menu[open]:not(.gidiyor) summary span::after{transform:translateY(-4.15px) rotate(-45deg)}
+  .menu nav{position:absolute;left:0;right:0;top:100%;height:calc(100dvh - var(--bar));overflow:auto;overscroll-behavior:contain;background:#fff;padding:10px var(--pad) calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column;animation:menu-ac .42s cubic-bezier(.2,.8,.2,1) both}
+  .m-liste a{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:17px 0;border-bottom:1px solid #ececf0;color:var(--ink);animation:menu-satir .5s cubic-bezier(.2,.8,.2,1) both}.m-liste a:hover{text-decoration:none}
+  .m-liste b{font-size:27px;font-weight:600;line-height:1.15;letter-spacing:-.026em;transition:transform .25s,color .25s}.m-liste span{font-size:14px;color:var(--mut);white-space:nowrap}.m-liste a:active b{transform:translateX(6px);color:var(--blue)}
+  .bar>.btn{transition:opacity .25s,background .2s}.bar:has(.menu[open]:not(.gidiyor)){background:#fff}.bar:has(.menu[open]:not(.gidiyor))>.btn{opacity:0;visibility:hidden}
+  .m-siteler{display:none}
+  @media (min-height:740px){.m-siteler{flex:1 1 0;min-height:120px;max-height:320px;margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}}
+  .m-siteler a{display:flex;flex-direction:column;min-width:0;min-height:0;color:var(--ink);animation:menu-satir .55s .3s cubic-bezier(.2,.8,.2,1) both}.m-siteler a:nth-child(2){animation-delay:.36s}.m-siteler a:nth-child(3){animation-delay:.42s}
+  .m-siteler img{flex:1 1 0;min-height:0;width:100%;border-radius:16px;object-fit:cover;object-position:50% 0}.m-siteler span{padding-top:7px;font-size:14px;line-height:1.2;text-align:center;white-space:nowrap}
+  .m-alt{margin-top:auto;padding-top:24px;display:grid;gap:4px;text-align:center;animation:menu-satir .5s .46s cubic-bezier(.2,.8,.2,1) both}.bar .m-alt .btn{margin:0;min-height:54px;font-size:17px}.m-posta{padding:12px 0;font-size:15px;color:var(--mut)}
+  .m-liste a:nth-child(1){animation-delay:0.075s}
+  .m-liste a:nth-child(2){animation-delay:0.120s}
+  .m-liste a:nth-child(3){animation-delay:0.165s}
+  .m-liste a:nth-child(4){animation-delay:0.210s}
+  .m-liste a:nth-child(5){animation-delay:0.255s}
+  .m-liste a:nth-child(6){animation-delay:0.300s}
+  .gidiyor nav{animation:menu-kapat .26s cubic-bezier(.4,0,.8,.4) both}
+  @keyframes menu-ac{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}@keyframes menu-satir{from{opacity:0;transform:translateY(22px)}}@keyframes menu-kapat{to{opacity:0;transform:translateY(-14px)}}
+  body:has(.menu[open]:not(.gidiyor)){overflow:hidden}
   .soz{padding-inline:12px}.karo .btn{padding-inline:20px}.karo .acts{column-gap:18px}.karo p{font-size:18px}
   .yan-tel{border-width:6px}.iletisim{grid-template-columns:1fr}.posta{margin-top:0}
   .karo.ruya{display:block;height:auto;padding-top:44px}.ruya .soz{padding:0 var(--pad) 30px}.duvar{height:min(100vw,440px);padding:0 14px}
@@ -252,7 +268,6 @@ footer{padding:24px var(--pad) 32px;display:flex;align-items:center;gap:4px 32px
 @media (max-width:699px){
   :root{--pad:22px}
   .bar{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}.bar .btn{min-height:34px;font-size:14px;padding:6px 14px}.bar .btn::after{inset:-5px 0}.bar{gap:6px}
-  .menu nav{padding-bottom:16px}.menu nav a{font-size:21px;font-weight:500;padding:13px 0;border-top:1px solid #ececf0}.menu nav a:first-child{border:0}
   h1{font-size:clamp(38px,11.2vw,48px)}h2{font-size:clamp(30px,8.4vw,36px);line-height:1.12}
   .lead{font-size:18px;line-height:1.45}
 

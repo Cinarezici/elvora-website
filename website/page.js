@@ -3,10 +3,16 @@ const $=(s,p=document)=>p.querySelector(s),$$=(s,p=document)=>[...p.querySelecto
 const sakin=matchMedia('(prefers-reduced-motion:reduce)');
 
 // telefon menüsü
-const menu=$('.menu');
-menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false});
-document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;$('summary',menu).focus()}});
+const menu=$('.menu');let kapanis=0;
+const menuKapat=()=>{if(!menu.open||kapanis)return;menu.classList.add('gidiyor');kapanis=setTimeout(()=>{menu.open=false;menu.classList.remove('gidiyor');kapanis=0},sakin.matches?0:260)};
+$('summary',menu).addEventListener('click',e=>{if(menu.open){e.preventDefault();menuKapat()}});
+menu.addEventListener('click',e=>{if(e.target.closest('a'))menuKapat()});
+document.addEventListener('click',e=>{if(!menu.contains(e.target))menuKapat()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menuKapat();$('summary',menu).focus()}});
+matchMedia('(min-width:900px)').addEventListener('change',e=>{if(e.matches)menu.open=false});
+
+// logo: her yerden sayfanın en başına
+$$('.mark').forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();menuKapat();history.replaceState(null,'',location.pathname+location.search);scrollTo({top:0,behavior:sakin.matches?'auto':'smooth'})}));
 
 // ilk ekrandaki telefonlar: parmakla geçilir, ortadaki öne çıkar, yandakine dokununca ortaya gelir
 const sira=$('.uclu'),cepler=$$('.cep',sira),noktalar=$$('.hangi i');let secili=3,bekle=0;
