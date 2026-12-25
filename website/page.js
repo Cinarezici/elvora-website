@@ -168,7 +168,7 @@ F.addEventListener('submit',async ev=>{
     const r=await fetch(F.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(F)});if(!r.ok)throw r.status;
     const t=document.createElement('div');t.className='dar tamam';t.tabIndex=-1;t.setAttribute('role','status');t.innerHTML='<h2>Talebiniz bize ulaştı.</h2><p class="lead">Bir iş günü içinde size döneriz.</p>';F.parentElement.replaceWith(t);t.focus({preventScroll:true});t.scrollIntoView({block:'center'});
   }catch{
-    d.disabled=false;d.textContent='Görüşme isteyin';p.className='kotu';p.innerHTML='Talebiniz gönderilemedi. Yeniden deneyin ya da <a href="mailto:cinar@elvoraglobal.com">cinar@elvoraglobal.com</a> adresine yazın.';
+    d.disabled=false;d.textContent='Sitenizi isteyin';p.className='kotu';p.innerHTML='Talebiniz gönderilemedi. Yeniden deneyin ya da <a href="mailto:cinar@elvoraglobal.com">cinar@elvoraglobal.com</a> adresine yazın.';
   }
 });
 })();

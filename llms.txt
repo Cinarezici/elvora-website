@@ -10,7 +10,7 @@ Nasıl çalışır:
 - Talep ad, telefon, tarih ve kişi sayısıyla yönetici paneline düşer.
 - İşletme onaylayınca iş takvime kendiliğinden yazılır. Aynı yer, gün ve saate ikinci onay verilmez.
 - Yazı, fotoğraf, ürün ve talepler işletmenin kendi kontrolündedir.
-- Teslim listesi, takvim ve fiyat işe başlamadan yazılır. Teslimden sonra 90 gün destek verilir.
+- Sitenin ilk çalışması ücret alınmadan hazırlanır. İşletme beğenirse teslim listesi, takvim ve fiyat yazılı gelir, site ödeme sonrası yayına alınır. Beğenmezse ödeme yapmaz. Teslimden sonra 90 gün destek verilir.
 - Google sıralaması için söz verilmez.
 
 ## Yayındaki siteler
