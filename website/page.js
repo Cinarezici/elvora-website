@@ -15,8 +15,8 @@ matchMedia('(min-width:900px)').addEventListener('change',e=>{if(e.matches)menu.
 $$('.mark').forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();menuKapat();history.replaceState(null,'',location.pathname+location.search);scrollTo({top:0,behavior:sakin.matches?'auto':'smooth'})}));
 
 // ilk ekrandaki telefonlar: parmakla geçilir, ortadaki öne çıkar, yandakine dokununca ortaya gelir
-const sira=$('.uclu'),cepler=$$('.cep',sira),noktalar=$$('.hangi i');let secili=3,bekle=0;
-const SIRA=['1984','emicas','beyaz','kayaden','kayaci','ruya','gold','asilkan','aksa'];
+const sira=$('.uclu'),cepler=$$('.cep',sira),noktalar=$$('.hangi i');let secili=4,bekle=0;
+const SIRA=['1984','emicas','beyaz','kayaden','entomex','kayaci','ruya','gold','soysal','kocaeli','casa','asilkan','aksa'];
 const orta=k=>k.offsetLeft+k.offsetWidth/2-sira.clientWidth/2;
 const diz=()=>{bekle=0;if(!sira.clientWidth)return;
   const x=sira.scrollLeft,uz=cepler.map(k=>Math.abs(orta(k)-x)),adim=cepler[0].offsetWidth+12;
@@ -103,7 +103,7 @@ const adres=()=>{const m=location.hash.match(/^#incele-(.+)/);if(m)ac(m[1],false
 addEventListener('popstate',adres);adres();
 
 // ilk ekranın vitrini
-let vitrinde='kayaden';
+let vitrinde='entomex';
 const sahne=$('.sahne'),buyuk=$('.ust-kare'),kucuk=$('.yan-tel img');
 $$('.raf button').forEach(b=>b.addEventListener('click',async()=>{
   const k=vitrinde=b.dataset.site,film=k==='kayaden';

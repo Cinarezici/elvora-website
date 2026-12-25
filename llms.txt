@@ -19,6 +19,10 @@ Nasıl çalışır:
 - [Kayacı Makine](https://kayacimakine.com.tr): Mersin, CNC işleme, 7 dil
 - [EMICAS Group](https://emicasgroup.com/tr/): tarım ve dış ticaret, 4 dil
 - [Beyaz Saray](https://beyazsaraydugunsalonu.com/): Antalya, düğün salonu
+- [Gold Saray](https://golddugunsalonu.com.tr/): Antalya, düğün salonu
+- [Soysal Oto](https://mersinsoysaloto.com/): Mersin, oto kurtarma, tamir ve nakliyat
+- [Kocaeli Tadilat](https://www.kocaelidetadilat.com/): İzmit, anahtar teslim tadilat
+- [Casa Bridge](https://www.casabridgeitaly.com/): İtalya’da öğrenciler için ev arama
 - [Aksa Türkiye](https://aksailahigrubu.com/): ilahi grubu ve semazen ekibi
 
 ## İletişim
