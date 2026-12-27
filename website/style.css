@@ -56,6 +56,7 @@ img,video{display:block}
 .ruya{--bg:#3a1636}.ruya .btn{color:#3a1636}.kayaden{--bg:#0d2a40}.kayaci{--bg:#7d4a1c}
 .emicas{--bg:#dce3fa;--on:#14206e}.beyaz{--bg:#26170f}.gold{--bg:#f3e6c8;--on:#2b1d10}.f1984{--bg:#f8522f;--on:#121414}.asilkan{--bg:#4b0e1a}.aksa{--bg:#ecd0a2;--on:#23170d}
 .entomex{--bg:#0e6b3c}.soysal{--bg:#ffcd1c;--on:#14130f}.kocaeli{--bg:#1c2433}.casa{--bg:#223a29}
+.ipek{--bg:#153a27;--son:-130cqw}.waffle{--bg:#4c1a8c;--son:-150cqw}.blackframe{--bg:#141414;--son:-150cqw}.ayda{--bg:#3b201a;--son:-130cqw}.pariltim{--bg:#0d5c31;--son:-130cqw}.suya{--bg:#1553ad;--son:-130cqw}.akdeniz{--bg:#14286e;--son:-130cqw}
 
 /* görüntü kendi içinde --bas konumundan --son konumuna kayar */
 .ekran{container-type:size;flex:none;aspect-ratio:31/20;width:min(84%,600px);margin-top:auto;border-radius:14px 14px 0 0;overflow:hidden}
